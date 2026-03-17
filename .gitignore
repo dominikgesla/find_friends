@@ -1,0 +1,6 @@
+.env
+.vscode
+logs.log
+create_model.ipynb
+name_clusters.ipynb
+__pycache__/
